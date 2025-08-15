@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobSphere - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-image: url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=2670&auto=format&fit=crop');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        main {
+            flex: 1;
+        }
+        .bg-overlay {
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+        .btn-pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .logo-circle {
+            color: white;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 9999px;
+            height: 40px;
+            width: 40px;
+            background-color: rgba(255, 255, 255, 0.2);
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+<body class="text-gray-900" id="top">
+    <header class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-2 text-white">
+                <div class="logo-circle">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <span class="text-2xl font-bold">JobSphere</span>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="home.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">Home</a>
+                <a href="about.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">About</a>
+                <a href="jobs.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">Jobs</a>
+                <a href="login.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">Login</a>
+                <a href="contact.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="jobs">
+            <div class="container mx-auto px-6 section-container">
+                <h2 class="text-3xl font-bold text-center text-gray-800">Featured Jobs</h2>
+                <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded-full">Freshers</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Junior Software Developer</h3>
+                        <p class="text-gray-500 mt-2">Company: Startup Innovators</p>
+                        <p class="text-gray-500 mt-1">Location: Bengaluru, India</p>
+                        <p class="text-gray-500 mt-1">Salary: $40,000 - $50,000</p>
+                        <button onclick="showApplicationForm('Junior Software Developer')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded-full">Freshers</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Trainee Data Analyst</h3>
+                        <p class="text-gray-500 mt-2">Company: Data Insights</p>
+                        <p class="text-gray-500 mt-1">Location: Hyderabad, India</p>
+                        <p class="text-gray-500 mt-1">Salary: $35,000 - $45,000</p>
+                        <button onclick="showApplicationForm('Trainee Data Analyst')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded-full">Freshers</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Marketing Intern</h3>
+                        <p class="text-gray-500 mt-2">Company: Brand Boosters</p>
+                        <p class="text-gray-500 mt-1">Location: Mumbai, India</p>
+                        <p class="text-gray-500 mt-1">Salary: $30,000 - $40,000</p>
+                        <button onclick="showApplicationForm('Marketing Intern')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Experienced</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Senior Software Engineer</h3>
+                        <p class="text-gray-500 mt-2">Company: Tech Solutions Inc.</p>
+                        <p class="text-gray-500 mt-1">Location: San Francisco, CA</p>
+                        <p class="text-gray-500 mt-1">Salary: $120,000 - $150,000</p>
+                        <button onclick="showApplicationForm('Senior Software Engineer')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Experienced</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Marketing Manager</h3>
+                        <p class="text-gray-500 mt-2">Company: Global Marketing Co.</p>
+                        <p class="text-gray-500 mt-1">Location: New York, NY</p>
+                        <p class="text-gray-500 mt-1">Salary: $90,000 - $110,000</p>
+                        <button onclick="showApplicationForm('Marketing Manager')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Experienced</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Senior UX/UI Designer</h3>
+                        <p class="text-gray-500 mt-2">Company: Creative Agency</p>
+                        <p class="text-gray-500 mt-1">Location: Remote</p>
+                        <p class="text-gray-500 mt-1">Salary: $80,000 - $100,000</p>
+                        <button onclick="showApplicationForm('Senior UX/UI Designer')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Experienced</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Data Scientist</h3>
+                        <p class="text-gray-500 mt-2">Company: Analytics Corp.</p>
+                        <p class="text-gray-500 mt-1">Location: Bengaluru, India</p>
+                        <p class="text-gray-500 mt-1">Salary: $100,000 - $130,000</p>
+                        <button onclick="showApplicationForm('Data Scientist')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Experienced</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Product Manager</h3>
+                        <p class="text-gray-500 mt-2">Company: Innovate Solutions</p>
+                        <p class="text-gray-500 mt-1">Location: Hyderabad, India</p>
+                        <p class="text-gray-500 mt-1">Salary: $110,000 - $140,000</p>
+                        <button onclick="showApplicationForm('Product Manager')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Experienced</span>
+                        <h3 class="text-xl font-semibold text-gray-800">DevOps Engineer</h3>
+                        <p class="text-gray-500 mt-2">Company: Cloud Services Ltd.</p>
+                        <p class="text-gray-500 mt-1">Location: Pune, India</p>
+                        <p class="text-gray-500 mt-1">Salary: $130,000 - $160,000</p>
+                        <button onclick="showApplicationForm('DevOps Engineer')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Experienced</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Financial Analyst</h3>
+                        <p class="text-gray-500 mt-2">Company: Capital Advisors</p>
+                        <p class="text-gray-500 mt-1">Location: Mumbai, India</p>
+                        <p class="text-gray-500 mt-1">Salary: $70,000 - $90,000</p>
+                        <button onclick="showApplicationForm('Financial Analyst')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Experienced</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Graphic Designer</h3>
+                        <p class="text-gray-500 mt-2">Company: Visual Spark</p>
+                        <p class="text-gray-500 mt-1">Location: Chennai, India</p>
+                        <p class="text-gray-500 mt-1">Salary: $60,000 - $80,000</p>
+                        <button onclick="showApplicationForm('Graphic Designer')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Experienced</span>
+                        <h3 class="text-xl font-semibold text-gray-800">HR Specialist</h3>
+                        <p class="text-gray-500 mt-2">Company: PeopleLink</p>
+                        <p class="text-gray-500 mt-1">Location: New Delhi, India</p>
+                        <p class="text-gray-500 mt-1">Salary: $65,000 - $85,000</p>
+                        <button onclick="showApplicationForm('HR Specialist')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Experienced</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Content Writer</h3>
+                        <p class="text-gray-500 mt-2">Company: WordStream Media</p>
+                        <p class="text-gray-500 mt-1">Location: Remote</p>
+                        <p class="text-gray-500 mt-1">Salary: $50,000 - $70,000</p>
+                        <button onclick="showApplicationForm('Content Writer')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Experienced</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Accountant</h3>
+                        <p class="text-gray-500 mt-2">Company: Finance Partners</p>
+                        <p class="text-gray-500 mt-1">Location: Hyderabad, India</p>
+                        <p class="text-gray-500 mt-1">Salary: $55,000 - $75,000</p>
+                        <button onclick="showApplicationForm('Accountant')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md transition duration-300 job-card relative">
+                        <span class="absolute top-4 right-4 bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded-full">Experienced</span>
+                        <h3 class="text-xl font-semibold text-gray-800">Full Stack Developer</h3>
+                        <p class="text-gray-500 mt-2">Company: WebForge</p>
+                        <p class="text-gray-500 mt-1">Location: Bengaluru, India</p>
+                        <p class="text-gray-500 mt-1">Salary: $125,000 - $155,000</p>
+                        <button onclick="showApplicationForm('Full Stack Developer')" class="mt-4 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div id="application-form-modal" class="fixed inset-0 bg-gray-900 bg-opacity-75 hidden items-center justify-center p-4 z-[100]">
+            <div class="bg-white rounded-lg p-8 w-full max-w-lg shadow-xl relative">
+                <button onclick="hideApplicationForm()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-800">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+                <h3 id="application-job-title" class="text-2xl font-bold text-gray-800 mb-6 text-center">Application Form</h3>
+                <form id="job-application-form">
+                    <div class="mb-4">
+                        <label for="fullName" class="block text-gray-700 font-medium mb-2">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-600" placeholder="e.g., John Doe" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                        <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-600" placeholder="e.g., yourname@example.com" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-600" placeholder="e.g., +1 (555) 123-4567" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="linkedin" class="block text-gray-700 font-medium mb-2">LinkedIn Profile URL</label>
+                        <input type="url" id="linkedin" name="linkedin" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-600" placeholder="e.g., https://linkedin.com/in/yourprofile">
+                    </div>
+                    <div class="mb-4">
+                        <label for="experience" class="block text-gray-700 font-medium mb-2">Years of Experience</label>
+                        <input type="number" id="experience" name="experience" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-600" min="0" placeholder="e.g., 5">
+                    </div>
+                    <div class="mb-6">
+                        <label for="coverLetter" class="block text-gray-700 font-medium mb-2">Cover Letter (Optional)</label>
+                        <textarea id="coverLetter" name="coverLetter" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-600" placeholder="Write a brief cover letter..."></textarea>
+                    </div>
+                    <div class="mb-6">
+                        <label for="resume" class="block text-gray-700 font-medium mb-2">Resume (PDF, DOCX)</label>
+                        <input type="file" id="resume" name="resume" class="w-full" required>
+                    </div>
+                    <button type="submit" class="w-full bg-indigo-600 text-white font-semibold py-3 rounded-lg hover:bg-indigo-700 transition duration-300">Submit Application</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="submission-success-modal" class="fixed inset-0 bg-gray-900 bg-opacity-75 hidden items-center justify-center p-4 z-[100]">
+            <div class="bg-white rounded-lg p-8 w-full max-w-sm text-center shadow-xl relative">
+                <button onclick="hideApplicationForm()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-800">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+                <div class="text-green-500 mx-auto h-16 w-16 flex items-center justify-center rounded-full bg-green-100 mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800">Submitted!</h3>
+                <p class="mt-2 text-gray-600">Your application has been submitted successfully.</p>
+                <button onclick="hideSuccessModal()" class="mt-6 w-full bg-indigo-600 text-white font-semibold py-2 rounded-lg hover:bg-indigo-700 transition duration-300">Close</button>
+            </div>
+        </div>
+    </main>
+    
+
+    <footer class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white py-10 text-center shadow-lg border-t-4 border-yellow-300">
+        <p class="text-lg font-medium">&copy; 2025 JobSphere. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('job-application-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            document.getElementById('application-form-modal').classList.add('hidden');
+            document.getElementById('application-form-modal').classList.remove('flex');
+            document.getElementById('submission-success-modal').classList.add('flex');
+            document.getElementById('submission-success-modal').classList.remove('hidden');
+            this.reset();
+        });
+
+        function showApplicationForm(jobTitle) {
+            document.getElementById('application-job-title').textContent = 'Application for ' + jobTitle;
+            document.getElementById('application-form-modal').classList.add('flex');
+            document.getElementById('application-form-modal').classList.remove('hidden');
+        }
+
+        function hideApplicationForm() {
+            document.getElementById('application-form-modal').classList.add('hidden');
+            document.getElementById('application-form-modal').classList.remove('flex');
+        }
+
+        function hideSuccessModal() {
+            document.getElementById('submission-success-modal').classList.add('hidden');
+            document.getElementById('submission-success-modal').classList.remove('flex');
+        }
+        
+    </script>
+</body>
+</html>

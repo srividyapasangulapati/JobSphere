@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobSphere - Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Added Font Awesome for bag logo -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-image: url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=2670&auto=format&fit=crop');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .section-container {
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 2.5rem 1.5rem;
+            margin: 2rem auto;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        main {
+            flex: 1;
+        }
+        .logo-circle {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .logo-circle i {
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body class="text-gray-900">
+
+<header class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center space-x-2 text-white">
+            <div class="logo-circle">
+                <i class="fas fa-briefcase"></i>
+            </div>
+            <span class="text-2xl font-bold">JobSphere</span>
+        </div>
+        <nav class="hidden md:flex space-x-8">
+            <a href="home.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">Home</a>
+            <a href="about.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">About</a>
+            <a href="jobs.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">Jobs</a>
+            <a href="login.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">Login</a>
+            <a href="contact.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- Rest of your HTML stays same -->
+
+
+    <!-- About Section -->
+    <main>
+        <section id="about">
+            <div class="container mx-auto px-6 max-w-6xl section-container text-center">
+                <h2 class="text-3xl font-bold text-blue-600">About Us</h2>
+                <p class="mt-4 text-lg text-gray-700 max-w-3xl mx-auto">
+                    JobSphere is dedicated to revolutionizing the job search experience. We are committed to creating a platform that is not only efficient but also inspiring, helping every user find their true calling.
+                </p>
+
+                <!-- Cards -->
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300 transform hover:scale-105">
+                        <div class="flex justify-center mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-blue-500" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm-1-9a1 1 0 000 2h2a1 1 0 100-2h-2zM9 9a1 1 0 00-1 1v4a1 1 0 102 0v-4a1 1 0 00-1-1z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800">Our Mission</h3>
+                        <p class="mt-2 text-gray-600">To connect talented professionals with innovative companies, creating a world where every individual can find meaningful work and thrive.</p>
+                    </div>
+
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300 transform hover:scale-105">
+                        <div class="flex justify-center mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-pink-500" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M10 12a2 2 0 100-4 2 2 0 000 4z" />
+                                <path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800">Our Vision</h3>
+                        <p class="mt-2 text-gray-600">To be the world's most trusted and user-friendly platform for career development and talent acquisition.</p>
+                    </div>
+
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300 transform hover:scale-105">
+                        <div class="flex justify-center mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-blue-400" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18H4v-3a4 4 0 0112 0v3z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800">Our Team</h3>
+                        <p class="mt-2 text-gray-600">A passionate and dedicated group of professionals working together to build a seamless and effective platform for our users.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-blue-500 to-pink-500 text-white py-8 mt-12">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+            <div>
+                <h4 class="text-lg font-semibold mb-3">JobSphere</h4>
+                <p class="text-gray-200 text-sm">Connecting talented professionals with their dream opportunities.</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold mb-3">Quick Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="home.html" class="hover:underline">Home</a></li>
+                    <li><a href="about.html" class="hover:underline">About</a></li>
+                    <li><a href="jobs.html" class="hover:underline">Jobs</a></li>
+                    <li><a href="contact.html" class="hover:underline">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold mb-3">Follow Us</h4>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <a href="#" class="hover:text-yellow-300">Facebook</a>
+                    <a href="#" class="hover:text-yellow-300">LinkedIn</a>
+                    <a href="#" class="hover:text-yellow-300">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-gray-200 text-sm mt-6 border-t border-white/40 pt-4">
+            &copy; 2025 JobSphere. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

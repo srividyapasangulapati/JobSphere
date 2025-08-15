@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobSphere - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-image: url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=2670&auto=format&fit=crop');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        main {
+            flex: 1;
+        }
+        .bg-overlay {
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+        .btn-pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .logo-circle {
+            color: white;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 9999px;
+            height: 40px;
+            width: 40px;
+            background-color: rgba(255,255,255,0.15);
+        }
+    </style>
+</head>
+<body class="text-gray-900" id="top">
+    <header class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-2 text-white">
+                <div class="logo-circle">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <span class="text-2xl font-bold">JobSphere</span>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="home.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">Home</a>
+                <a href="about.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">About</a>
+                <a href="jobs.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">Jobs</a>
+                <a href="login.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">Login</a>
+                <a href="contact.html" class="text-white hover:text-yellow-300 font-medium transition duration-300">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main -->
+    <main>
+        <section id="hero" class="bg-overlay text-white py-24 md:py-32 flex items-center justify-center text-center">
+            <div class="container mx-auto px-6">
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight">Find Your Dream Job Today</h1>
+                <p class="mt-4 text-xl md:text-2xl max-w-2xl mx-auto">Connecting talented individuals with top companies worldwide.</p>
+                <a href="jobs.html" class="mt-10 inline-block bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-600 text-white font-bold px-12 py-5 text-2xl rounded-full shadow-lg hover:from-blue-600 hover:via-indigo-600 hover:to-purple-700 transition duration-300 btn-pulse">
+                    Explore Jobs
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white py-10 text-center shadow-lg border-t-4 border-yellow-300">
+        <p class="text-lg font-medium">&copy; 2025 JobSphere. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
